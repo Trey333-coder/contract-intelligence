@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T19:23:17.768Z",
+  "generatedAt": "2026-11-30T20:27:10.554Z",
   "relationships": [
     {
       "from": "0xcc78a0acdf847a2c1714d2a925bb4477df5d48a6",
@@ -7381,104 +7381,6 @@
     },
     {
       "from": "0xe5d3a6e88590fc2a8037d9ccbd816c05b1ff5f11",
-      "to": "0xffffffffffffffffffffffffffffffffffffffff",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x20625f8201527f616c616e636500000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x2062616c616e5f8201527f636500000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x206e6f7420746865206f776e65725f8201525056",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x20746865207a65726f20615f8201527f64647265",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x58221220d69ddad760b1418aaab7a560e33df0ab",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x5f8201527f730000000000000000000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x656420616c6c6f77616e63652062656c6f775f82",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x66657220616d6f756e7420657863656564732062",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x6665722066726f6d20746865207a65726f206164",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x66657220746f20746865207a65726f2061646472",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x7300000000000000000000000000000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x756666696369656e7420616c6c6f77616e636500",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
-      "to": "0x9190611332565b60405180910390f35b61028461",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
       "to": "0xffffffffffffffffffffffffffffffffffffffff",
       "type": "bytecode_reference",
       "evidence": "PUSH20 constant",
