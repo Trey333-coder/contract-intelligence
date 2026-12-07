@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T20:27:10.473Z",
+  "generatedAt": "2026-12-07T20:57:34.493Z",
   "safety": "READ_ONLY",
   "summary": {
     "contracts": 975,
-    "verifiedSource": 88,
+    "verifiedSource": 91,
     "resolvedSelectors": 4539,
     "unresolvedSelectors": 3537,
     "familyCounts": {
@@ -25,7 +25,7 @@
         "name": "Atropa",
         "symbol": "ATROPA",
         "decimals": 18,
-        "totalSupply": "534935993151735402382225686",
+        "totalSupply": "534935992552946339385159649",
         "nameAnalysis": {
           "original": "Atropa",
           "normalized": "Atropa",
@@ -27434,7 +27434,7 @@
       },
       "metadata": {
         "name": "LIT ㉾",
-        "symbol": "ScrollZ ㉾",
+        "symbol": null,
         "decimals": 18,
         "totalSupply": "80000000000000000000",
         "nameAnalysis": {
@@ -42448,11 +42448,396 @@
         }
       },
       "classification": {
-        "family": "unknown_contract",
-        "confidence": "low",
-        "evidence": []
+        "family": "erc20_token",
+        "confidence": "high",
+        "evidence": [
+          "ERC-20 selector set"
+        ]
       },
-      "selectorDetails": [],
+      "selectorDetails": [
+        {
+          "selector": "0x06fdde03",
+          "signature": "name()",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "name()"
+          ],
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the contract or token name.",
+            "caution": "Display metadata only; it does not prove identity or legitimacy.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x095ea7b3",
+          "signature": "approve(address,uint256)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "approve(address,uint256)"
+          ],
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Token holder (state-changing)",
+            "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
+            "caution": "Approval does not move tokens immediately, but it grants spending authority.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x18160ddd",
+          "signature": "totalSupply()",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "totalSupply()"
+          ],
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the current total supply recorded by the contract.",
+            "caution": "This is total supply, not necessarily circulating supply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x23b872dd",
+          "signature": "transferFrom(address,address,uint256)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "transferFrom(address,address,uint256)"
+          ],
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Approved spender (state-changing)",
+            "effect": "Moves tokens from one address to another using an allowance or other authorization.",
+            "caution": "Usually reduces allowance; custom contracts may behave differently.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x313ce567",
+          "signature": "decimals()",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "decimals()"
+          ],
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how raw integer token units are displayed as decimal amounts.",
+            "caution": "The on-chain value is authoritative for formatting this contract's units.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x39509351",
+          "signature": "increaseAllowance(address,uint256)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "increaseAllowance(address,uint256)"
+          ],
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named increaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "selector": "0x42966c68",
+          "signature": "burn(uint256)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "burn(uint256)"
+          ],
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Token holder or authorized caller (state-changing)",
+            "effect": "Destroys a specified amount of tokens under the contract's rules.",
+            "caution": "Burning generally cannot be reversed.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x43000815",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x616c6c65",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x65000000",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x65206265",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x65656473",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x69656e74",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x70a08231",
+          "signature": "balanceOf(address)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "balanceOf(address)"
+          ],
+          "functionInfo": {
+            "category": "Balances",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the token balance recorded for an address.",
+            "caution": "The returned value uses the token's raw units and decimals.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x715018a6",
+          "signature": "renounceOwnership()",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "renounceOwnership()"
+          ],
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Sets ownership to no owner, commonly the zero address.",
+            "caution": "Often irreversible; verify implementation and pending-owner patterns.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x72656173",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x79cc6790",
+          "signature": "burnFrom(address,uint256)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "burnFrom(address,uint256)"
+          ],
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Approved or privileged caller (state-changing)",
+            "effect": "Destroys tokens held by another address using allowance or authority.",
+            "caution": "Check who is permitted to burn another holder's tokens.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x8161182a",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0x8da5cb5b",
+          "signature": "owner()",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "owner()"
+          ],
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the address recognized as the owner or administrator.",
+            "caution": "Owner powers must be determined from the actual callable functions and source.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0x95d89b41",
+          "signature": "symbol()",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "symbol()"
+          ],
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the short token symbol.",
+            "caution": "Symbols can be duplicated across different contracts.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0xa457c2d7",
+          "signature": "decreaseAllowance(address,uint256)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "decreaseAllowance(address,uint256)"
+          ],
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named decreaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "selector": "0xa9059cbb",
+          "signature": "transfer(address,uint256)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "transfer(address,uint256)"
+          ],
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Token holder (state-changing)",
+            "effect": "Moves tokens from the caller to another address.",
+            "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0xc4a11628",
+          "signature": null,
+          "confidence": "unknown",
+          "source": "4byte.directory",
+          "candidates": [],
+          "functionInfo": {
+            "category": "Unknown",
+            "access": "Unknown",
+            "effect": "The function signature has not been resolved.",
+            "caution": "Do not infer behavior from the 4-byte selector alone.",
+            "explanationConfidence": "unknown"
+          }
+        },
+        {
+          "selector": "0xdd62ed3e",
+          "signature": "allowance(address,address)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "allowance(address,address)"
+          ],
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how many tokens an owner has authorized a spender to use.",
+            "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "selector": "0xf2fde38b",
+          "signature": "transferOwnership(address)",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
+          "candidates": [
+            "transferOwnership(address)"
+          ],
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Transfers administrative ownership to another address.",
+            "caution": "Changes who may control owner-restricted functions.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        }
+      ],
       "sourceFunctionSignatures": [
         "allowance(address,address)",
         "approve(address,uint256)",
@@ -42644,9 +43029,24 @@
       },
       "risks": [],
       "bytecode": {
-        "size": 0,
-        "fingerprint": null,
-        "embeddedAddresses": []
+        "size": 6781,
+        "fingerprint": "fnv1a-bf3be47a-6781",
+        "embeddedAddresses": [
+          "0x20625f8201527f616c616e636500000000000000",
+          "0x2062616c616e5f8201527f636500000000000000",
+          "0x206e6f7420746865206f776e65725f8201525056",
+          "0x20746865207a65726f20615f8201527f64647265",
+          "0x58221220d69ddad760b1418aaab7a560e33df0ab",
+          "0x5f8201527f730000000000000000000000000000",
+          "0x656420616c6c6f77616e63652062656c6f775f82",
+          "0x66657220616d6f756e7420657863656564732062",
+          "0x6665722066726f6d20746865207a65726f206164",
+          "0x66657220746f20746865207a65726f2061646472",
+          "0x7300000000000000000000000000000000000000",
+          "0x756666696369656e7420616c6c6f77616e636500",
+          "0x9190611332565b60405180910390f35b61028461",
+          "0xffffffffffffffffffffffffffffffffffffffff"
+        ]
       },
       "source": {
         "verified": true,
@@ -42663,9 +43063,9 @@
       ],
       "errors": [],
       "conclusions": {
-        "technical": "unknown_contract (low confidence)",
+        "technical": "erc20_token (high confidence)",
         "metadata": "Unicode metadata identified; meaning remains unverified where no language/reference match exists.",
-        "selectors": "0/0 selectors resolved; ABI matches outrank public selector candidates.",
+        "selectors": "16/25 selectors resolved; ABI matches outrank public selector candidates.",
         "verificationBoundary": "Verified ABI matches are strong evidence. Public selector databases can be ambiguous, and unverified bytecode does not reveal every execution condition."
       }
     },
@@ -48129,8 +48529,8 @@
         {
           "selector": "0x06fdde03",
           "signature": "name()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "name()"
           ],
@@ -48139,14 +48539,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the contract or token name.",
             "caution": "Display metadata only; it does not prove identity or legitimacy.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x095ea7b3",
           "signature": "approve(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "approve(address,uint256)"
           ],
@@ -48155,14 +48555,14 @@
             "access": "Token holder (state-changing)",
             "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
             "caution": "Approval does not move tokens immediately, but it grants spending authority.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x18160ddd",
           "signature": "totalSupply()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "totalSupply()"
           ],
@@ -48171,14 +48571,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the current total supply recorded by the contract.",
             "caution": "This is total supply, not necessarily circulating supply.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x23b872dd",
           "signature": "transferFrom(address,address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transferFrom(address,address,uint256)"
           ],
@@ -48187,14 +48587,14 @@
             "access": "Approved spender (state-changing)",
             "effect": "Moves tokens from one address to another using an allowance or other authorization.",
             "caution": "Usually reduces allowance; custom contracts may behave differently.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x313ce567",
           "signature": "decimals()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "decimals()"
           ],
@@ -48203,14 +48603,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns how raw integer token units are displayed as decimal amounts.",
             "caution": "The on-chain value is authoritative for formatting this contract's units.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x39509351",
           "signature": "increaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "increaseAllowance(address,uint256)"
           ],
@@ -48219,14 +48619,14 @@
             "access": "Unknown until ABI mutability/source is inspected",
             "effect": "Custom contract function named increaseAllowance.",
             "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
+            "explanationConfidence": "verified name; meaning inferred"
           }
         },
         {
           "selector": "0x42966c68",
           "signature": "burn(uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "burn(uint256)"
           ],
@@ -48235,7 +48635,7 @@
             "access": "Token holder or authorized caller (state-changing)",
             "effect": "Destroys a specified amount of tokens under the contract's rules.",
             "caution": "Burning generally cannot be reversed.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -48353,8 +48753,8 @@
         {
           "selector": "0x70a08231",
           "signature": "balanceOf(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "balanceOf(address)"
           ],
@@ -48363,14 +48763,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the token balance recorded for an address.",
             "caution": "The returned value uses the token's raw units and decimals.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x715018a6",
           "signature": "renounceOwnership()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "renounceOwnership()"
           ],
@@ -48379,7 +48779,7 @@
             "access": "Usually current owner (state-changing)",
             "effect": "Sets ownership to no owner, commonly the zero address.",
             "caution": "Often irreversible; verify implementation and pending-owner patterns.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -48399,8 +48799,8 @@
         {
           "selector": "0x79cc6790",
           "signature": "burnFrom(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "burnFrom(address,uint256)"
           ],
@@ -48409,7 +48809,7 @@
             "access": "Approved or privileged caller (state-changing)",
             "effect": "Destroys tokens held by another address using allowance or authority.",
             "caution": "Check who is permitted to burn another holder's tokens.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -48429,8 +48829,8 @@
         {
           "selector": "0x8da5cb5b",
           "signature": "owner()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "owner()"
           ],
@@ -48439,14 +48839,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the address recognized as the owner or administrator.",
             "caution": "Owner powers must be determined from the actual callable functions and source.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x95d89b41",
           "signature": "symbol()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "symbol()"
           ],
@@ -48455,14 +48855,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the short token symbol.",
             "caution": "Symbols can be duplicated across different contracts.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0xa457c2d7",
           "signature": "decreaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "decreaseAllowance(address,uint256)"
           ],
@@ -48471,14 +48871,14 @@
             "access": "Unknown until ABI mutability/source is inspected",
             "effect": "Custom contract function named decreaseAllowance.",
             "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
+            "explanationConfidence": "verified name; meaning inferred"
           }
         },
         {
           "selector": "0xa9059cbb",
           "signature": "transfer(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transfer(address,uint256)"
           ],
@@ -48487,7 +48887,7 @@
             "access": "Token holder (state-changing)",
             "effect": "Moves tokens from the caller to another address.",
             "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -48507,8 +48907,8 @@
         {
           "selector": "0xdd62ed3e",
           "signature": "allowance(address,address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "allowance(address,address)"
           ],
@@ -48517,14 +48917,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns how many tokens an owner has authorized a spender to use.",
             "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0xf2fde38b",
           "signature": "transferOwnership(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transferOwnership(address)"
           ],
@@ -48533,12 +48933,190 @@
             "access": "Usually current owner (state-changing)",
             "effect": "Transfers administrative ownership to another address.",
             "caution": "Changes who may control owner-restricted functions.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         }
       ],
-      "sourceFunctionSignatures": [],
-      "sourceFunctionDetails": [],
+      "sourceFunctionSignatures": [
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "burn(uint256)",
+        "burnFrom(address,uint256)",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "increaseAllowance(address,uint256)",
+        "name()",
+        "owner()",
+        "renounceOwnership()",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "transferOwnership(address)"
+      ],
+      "sourceFunctionDetails": [
+        {
+          "signature": "allowance(address,address)",
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how many tokens an owner has authorized a spender to use.",
+            "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "approve(address,uint256)",
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Token holder (state-changing)",
+            "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
+            "caution": "Approval does not move tokens immediately, but it grants spending authority.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "balanceOf(address)",
+          "functionInfo": {
+            "category": "Balances",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the token balance recorded for an address.",
+            "caution": "The returned value uses the token's raw units and decimals.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "burn(uint256)",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Token holder or authorized caller (state-changing)",
+            "effect": "Destroys a specified amount of tokens under the contract's rules.",
+            "caution": "Burning generally cannot be reversed.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "burnFrom(address,uint256)",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Approved or privileged caller (state-changing)",
+            "effect": "Destroys tokens held by another address using allowance or authority.",
+            "caution": "Check who is permitted to burn another holder's tokens.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "decimals()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how raw integer token units are displayed as decimal amounts.",
+            "caution": "The on-chain value is authoritative for formatting this contract's units.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "decreaseAllowance(address,uint256)",
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named decreaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "signature": "increaseAllowance(address,uint256)",
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named increaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "signature": "name()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the contract or token name.",
+            "caution": "Display metadata only; it does not prove identity or legitimacy.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "owner()",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the address recognized as the owner or administrator.",
+            "caution": "Owner powers must be determined from the actual callable functions and source.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "renounceOwnership()",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Sets ownership to no owner, commonly the zero address.",
+            "caution": "Often irreversible; verify implementation and pending-owner patterns.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "symbol()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the short token symbol.",
+            "caution": "Symbols can be duplicated across different contracts.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "totalSupply()",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the current total supply recorded by the contract.",
+            "caution": "This is total supply, not necessarily circulating supply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transfer(address,uint256)",
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Token holder (state-changing)",
+            "effect": "Moves tokens from the caller to another address.",
+            "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transferFrom(address,address,uint256)",
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Approved spender (state-changing)",
+            "effect": "Moves tokens from one address to another using an allowance or other authorization.",
+            "caution": "Usually reduces allowance; custom contracts may behave differently.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transferOwnership(address)",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Transfers administrative ownership to another address.",
+            "caution": "Changes who may control owner-restricted functions.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        }
+      ],
       "probes": {
         "owner": "0x08fe5c72173044314a74705089d014a4416ed71d",
         "implementation": null,
@@ -48576,11 +49154,11 @@
         ]
       },
       "source": {
-        "verified": false,
-        "contractName": null,
-        "compilerVersion": null,
+        "verified": true,
+        "contractName": "DEI",
+        "compilerVersion": "v0.8.21+commit.d9974bed",
         "proxy": false,
-        "abiFunctionCount": 0
+        "abiFunctionCount": 16
       },
       "discovery": [
         {
@@ -52638,8 +53216,8 @@
         {
           "selector": "0x06fdde03",
           "signature": "name()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "name()"
           ],
@@ -52648,14 +53226,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the contract or token name.",
             "caution": "Display metadata only; it does not prove identity or legitimacy.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x095ea7b3",
           "signature": "approve(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "approve(address,uint256)"
           ],
@@ -52664,14 +53242,14 @@
             "access": "Token holder (state-changing)",
             "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
             "caution": "Approval does not move tokens immediately, but it grants spending authority.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x18160ddd",
           "signature": "totalSupply()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "totalSupply()"
           ],
@@ -52680,14 +53258,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the current total supply recorded by the contract.",
             "caution": "This is total supply, not necessarily circulating supply.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x23b872dd",
           "signature": "transferFrom(address,address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transferFrom(address,address,uint256)"
           ],
@@ -52696,14 +53274,14 @@
             "access": "Approved spender (state-changing)",
             "effect": "Moves tokens from one address to another using an allowance or other authorization.",
             "caution": "Usually reduces allowance; custom contracts may behave differently.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x313ce567",
           "signature": "decimals()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "decimals()"
           ],
@@ -52712,14 +53290,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns how raw integer token units are displayed as decimal amounts.",
             "caution": "The on-chain value is authoritative for formatting this contract's units.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x39509351",
           "signature": "increaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "increaseAllowance(address,uint256)"
           ],
@@ -52728,14 +53306,14 @@
             "access": "Unknown until ABI mutability/source is inspected",
             "effect": "Custom contract function named increaseAllowance.",
             "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
+            "explanationConfidence": "verified name; meaning inferred"
           }
         },
         {
           "selector": "0x42966c68",
           "signature": "burn(uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "burn(uint256)"
           ],
@@ -52744,7 +53322,7 @@
             "access": "Token holder or authorized caller (state-changing)",
             "effect": "Destroys a specified amount of tokens under the contract's rules.",
             "caution": "Burning generally cannot be reversed.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -52834,8 +53412,8 @@
         {
           "selector": "0x70a08231",
           "signature": "balanceOf(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "balanceOf(address)"
           ],
@@ -52844,14 +53422,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the token balance recorded for an address.",
             "caution": "The returned value uses the token's raw units and decimals.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x715018a6",
           "signature": "renounceOwnership()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "renounceOwnership()"
           ],
@@ -52860,7 +53438,7 @@
             "access": "Usually current owner (state-changing)",
             "effect": "Sets ownership to no owner, commonly the zero address.",
             "caution": "Often irreversible; verify implementation and pending-owner patterns.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -52880,8 +53458,8 @@
         {
           "selector": "0x79cc6790",
           "signature": "burnFrom(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "burnFrom(address,uint256)"
           ],
@@ -52890,7 +53468,7 @@
             "access": "Approved or privileged caller (state-changing)",
             "effect": "Destroys tokens held by another address using allowance or authority.",
             "caution": "Check who is permitted to burn another holder's tokens.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -52910,8 +53488,8 @@
         {
           "selector": "0x8da5cb5b",
           "signature": "owner()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "owner()"
           ],
@@ -52920,14 +53498,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the address recognized as the owner or administrator.",
             "caution": "Owner powers must be determined from the actual callable functions and source.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x95d89b41",
           "signature": "symbol()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "symbol()"
           ],
@@ -52936,14 +53514,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the short token symbol.",
             "caution": "Symbols can be duplicated across different contracts.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0xa457c2d7",
           "signature": "decreaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "decreaseAllowance(address,uint256)"
           ],
@@ -52952,14 +53530,14 @@
             "access": "Unknown until ABI mutability/source is inspected",
             "effect": "Custom contract function named decreaseAllowance.",
             "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
+            "explanationConfidence": "verified name; meaning inferred"
           }
         },
         {
           "selector": "0xa9059cbb",
           "signature": "transfer(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transfer(address,uint256)"
           ],
@@ -52968,7 +53546,7 @@
             "access": "Token holder (state-changing)",
             "effect": "Moves tokens from the caller to another address.",
             "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -52988,8 +53566,8 @@
         {
           "selector": "0xdd62ed3e",
           "signature": "allowance(address,address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "allowance(address,address)"
           ],
@@ -52998,14 +53576,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns how many tokens an owner has authorized a spender to use.",
             "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0xf2fde38b",
           "signature": "transferOwnership(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transferOwnership(address)"
           ],
@@ -53014,12 +53592,190 @@
             "access": "Usually current owner (state-changing)",
             "effect": "Transfers administrative ownership to another address.",
             "caution": "Changes who may control owner-restricted functions.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         }
       ],
-      "sourceFunctionSignatures": [],
-      "sourceFunctionDetails": [],
+      "sourceFunctionSignatures": [
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "burn(uint256)",
+        "burnFrom(address,uint256)",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "increaseAllowance(address,uint256)",
+        "name()",
+        "owner()",
+        "renounceOwnership()",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "transferOwnership(address)"
+      ],
+      "sourceFunctionDetails": [
+        {
+          "signature": "allowance(address,address)",
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how many tokens an owner has authorized a spender to use.",
+            "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "approve(address,uint256)",
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Token holder (state-changing)",
+            "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
+            "caution": "Approval does not move tokens immediately, but it grants spending authority.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "balanceOf(address)",
+          "functionInfo": {
+            "category": "Balances",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the token balance recorded for an address.",
+            "caution": "The returned value uses the token's raw units and decimals.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "burn(uint256)",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Token holder or authorized caller (state-changing)",
+            "effect": "Destroys a specified amount of tokens under the contract's rules.",
+            "caution": "Burning generally cannot be reversed.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "burnFrom(address,uint256)",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Approved or privileged caller (state-changing)",
+            "effect": "Destroys tokens held by another address using allowance or authority.",
+            "caution": "Check who is permitted to burn another holder's tokens.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "decimals()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how raw integer token units are displayed as decimal amounts.",
+            "caution": "The on-chain value is authoritative for formatting this contract's units.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "decreaseAllowance(address,uint256)",
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named decreaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "signature": "increaseAllowance(address,uint256)",
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named increaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "signature": "name()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the contract or token name.",
+            "caution": "Display metadata only; it does not prove identity or legitimacy.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "owner()",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the address recognized as the owner or administrator.",
+            "caution": "Owner powers must be determined from the actual callable functions and source.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "renounceOwnership()",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Sets ownership to no owner, commonly the zero address.",
+            "caution": "Often irreversible; verify implementation and pending-owner patterns.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "symbol()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the short token symbol.",
+            "caution": "Symbols can be duplicated across different contracts.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "totalSupply()",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the current total supply recorded by the contract.",
+            "caution": "This is total supply, not necessarily circulating supply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transfer(address,uint256)",
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Token holder (state-changing)",
+            "effect": "Moves tokens from the caller to another address.",
+            "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transferFrom(address,address,uint256)",
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Approved spender (state-changing)",
+            "effect": "Moves tokens from one address to another using an allowance or other authorization.",
+            "caution": "Usually reduces allowance; custom contracts may behave differently.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transferOwnership(address)",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Transfers administrative ownership to another address.",
+            "caution": "Changes who may control owner-restricted functions.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        }
+      ],
       "probes": {
         "owner": "0xb6936b8e82626405f6e601d54a8292881d86b47d",
         "implementation": null,
@@ -53057,11 +53813,11 @@
         ]
       },
       "source": {
-        "verified": false,
-        "contractName": null,
-        "compilerVersion": null,
+        "verified": true,
+        "contractName": "HOST",
+        "compilerVersion": "v0.8.21+commit.d9974bed",
         "proxy": false,
-        "abiFunctionCount": 0
+        "abiFunctionCount": 16
       },
       "discovery": [
         {
@@ -54317,7 +55073,7 @@
         "initialSupplySnapshot": 700
       },
       "metadata": {
-        "name": null,
+        "name": "Century Means Silence",
         "symbol": "PUNK",
         "decimals": 18,
         "totalSupply": "700000000000000000000",
@@ -83016,7 +83772,7 @@
         "name": "One Time Pass Fake",
         "symbol": "OTPF",
         "decimals": 18,
-        "totalSupply": "76716500000000000000000",
+        "totalSupply": "76754500000000000000000",
         "nameAnalysis": {
           "original": "One Time Pass Fake",
           "normalized": "One Time Pass Fake",
@@ -98274,396 +99030,11 @@
         }
       },
       "classification": {
-        "family": "erc20_token",
-        "confidence": "high",
-        "evidence": [
-          "ERC-20 selector set"
-        ]
+        "family": "unknown_contract",
+        "confidence": "low",
+        "evidence": []
       },
-      "selectorDetails": [
-        {
-          "selector": "0x06fdde03",
-          "signature": "name()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "name()"
-          ],
-          "functionInfo": {
-            "category": "Metadata",
-            "access": "Anyone (read-only)",
-            "effect": "Returns the contract or token name.",
-            "caution": "Display metadata only; it does not prove identity or legitimacy.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x095ea7b3",
-          "signature": "approve(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "approve(address,uint256)"
-          ],
-          "functionInfo": {
-            "category": "Approvals",
-            "access": "Token holder (state-changing)",
-            "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
-            "caution": "Approval does not move tokens immediately, but it grants spending authority.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x18160ddd",
-          "signature": "totalSupply()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "totalSupply()"
-          ],
-          "functionInfo": {
-            "category": "Supply",
-            "access": "Anyone (read-only)",
-            "effect": "Returns the current total supply recorded by the contract.",
-            "caution": "This is total supply, not necessarily circulating supply.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x23b872dd",
-          "signature": "transferFrom(address,address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "transferFrom(address,address,uint256)"
-          ],
-          "functionInfo": {
-            "category": "Transfers",
-            "access": "Approved spender (state-changing)",
-            "effect": "Moves tokens from one address to another using an allowance or other authorization.",
-            "caution": "Usually reduces allowance; custom contracts may behave differently.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x313ce567",
-          "signature": "decimals()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "decimals()"
-          ],
-          "functionInfo": {
-            "category": "Metadata",
-            "access": "Anyone (read-only)",
-            "effect": "Returns how raw integer token units are displayed as decimal amounts.",
-            "caution": "The on-chain value is authoritative for formatting this contract's units.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x39509351",
-          "signature": "increaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
-          "candidates": [
-            "increaseAllowance(address,uint256)"
-          ],
-          "functionInfo": {
-            "category": "Custom Function",
-            "access": "Unknown until ABI mutability/source is inspected",
-            "effect": "Custom contract function named increaseAllowance.",
-            "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
-          }
-        },
-        {
-          "selector": "0x42966c68",
-          "signature": "burn(uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "burn(uint256)"
-          ],
-          "functionInfo": {
-            "category": "Supply",
-            "access": "Token holder or authorized caller (state-changing)",
-            "effect": "Destroys a specified amount of tokens under the contract's rules.",
-            "caution": "Burning generally cannot be reversed.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x43000815",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x616c6c65",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x65000000",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x65206265",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x65656473",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x69656e74",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x70a08231",
-          "signature": "balanceOf(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "balanceOf(address)"
-          ],
-          "functionInfo": {
-            "category": "Balances",
-            "access": "Anyone (read-only)",
-            "effect": "Returns the token balance recorded for an address.",
-            "caution": "The returned value uses the token's raw units and decimals.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x715018a6",
-          "signature": "renounceOwnership()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "renounceOwnership()"
-          ],
-          "functionInfo": {
-            "category": "Administration",
-            "access": "Usually current owner (state-changing)",
-            "effect": "Sets ownership to no owner, commonly the zero address.",
-            "caution": "Often irreversible; verify implementation and pending-owner patterns.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x72656173",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x79cc6790",
-          "signature": "burnFrom(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "burnFrom(address,uint256)"
-          ],
-          "functionInfo": {
-            "category": "Supply",
-            "access": "Approved or privileged caller (state-changing)",
-            "effect": "Destroys tokens held by another address using allowance or authority.",
-            "caution": "Check who is permitted to burn another holder's tokens.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x8161182a",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0x8da5cb5b",
-          "signature": "owner()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "owner()"
-          ],
-          "functionInfo": {
-            "category": "Administration",
-            "access": "Anyone (read-only)",
-            "effect": "Returns the address recognized as the owner or administrator.",
-            "caution": "Owner powers must be determined from the actual callable functions and source.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0x95d89b41",
-          "signature": "symbol()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "symbol()"
-          ],
-          "functionInfo": {
-            "category": "Metadata",
-            "access": "Anyone (read-only)",
-            "effect": "Returns the short token symbol.",
-            "caution": "Symbols can be duplicated across different contracts.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0xa457c2d7",
-          "signature": "decreaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
-          "candidates": [
-            "decreaseAllowance(address,uint256)"
-          ],
-          "functionInfo": {
-            "category": "Custom Function",
-            "access": "Unknown until ABI mutability/source is inspected",
-            "effect": "Custom contract function named decreaseAllowance.",
-            "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
-          }
-        },
-        {
-          "selector": "0xa9059cbb",
-          "signature": "transfer(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "transfer(address,uint256)"
-          ],
-          "functionInfo": {
-            "category": "Transfers",
-            "access": "Token holder (state-changing)",
-            "effect": "Moves tokens from the caller to another address.",
-            "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0xc4a11628",
-          "signature": null,
-          "confidence": "unknown",
-          "source": "4byte.directory",
-          "candidates": [],
-          "functionInfo": {
-            "category": "Unknown",
-            "access": "Unknown",
-            "effect": "The function signature has not been resolved.",
-            "caution": "Do not infer behavior from the 4-byte selector alone.",
-            "explanationConfidence": "unknown"
-          }
-        },
-        {
-          "selector": "0xdd62ed3e",
-          "signature": "allowance(address,address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "allowance(address,address)"
-          ],
-          "functionInfo": {
-            "category": "Approvals",
-            "access": "Anyone (read-only)",
-            "effect": "Returns how many tokens an owner has authorized a spender to use.",
-            "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
-            "explanationConfidence": "known signature glossary"
-          }
-        },
-        {
-          "selector": "0xf2fde38b",
-          "signature": "transferOwnership(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
-          "candidates": [
-            "transferOwnership(address)"
-          ],
-          "functionInfo": {
-            "category": "Administration",
-            "access": "Usually current owner (state-changing)",
-            "effect": "Transfers administrative ownership to another address.",
-            "caution": "Changes who may control owner-restricted functions.",
-            "explanationConfidence": "known signature glossary"
-          }
-        }
-      ],
+      "selectorDetails": [],
       "sourceFunctionSignatures": [],
       "sourceFunctionDetails": [],
       "probes": {
@@ -98677,24 +99048,9 @@
       },
       "risks": [],
       "bytecode": {
-        "size": 6781,
-        "fingerprint": "fnv1a-70198e56-6781",
-        "embeddedAddresses": [
-          "0x20625f8201527f616c616e636500000000000000",
-          "0x2062616c616e5f8201527f636500000000000000",
-          "0x206e6f7420746865206f776e65725f8201525056",
-          "0x20746865207a65726f20615f8201527f64647265",
-          "0x58221220f65c4e6056cd09feedfdd29be016f1e5",
-          "0x5f8201527f730000000000000000000000000000",
-          "0x656420616c6c6f77616e63652062656c6f775f82",
-          "0x66657220616d6f756e7420657863656564732062",
-          "0x6665722066726f6d20746865207a65726f206164",
-          "0x66657220746f20746865207a65726f2061646472",
-          "0x7300000000000000000000000000000000000000",
-          "0x756666696369656e7420616c6c6f77616e636500",
-          "0x9190611332565b60405180910390f35b61028461",
-          "0xffffffffffffffffffffffffffffffffffffffff"
-        ]
+        "size": 0,
+        "fingerprint": null,
+        "embeddedAddresses": []
       },
       "source": {
         "verified": false,
@@ -98711,9 +99067,9 @@
       ],
       "errors": [],
       "conclusions": {
-        "technical": "erc20_token (high confidence)",
+        "technical": "unknown_contract (low confidence)",
         "metadata": "Unicode metadata identified; meaning remains unverified where no language/reference match exists.",
-        "selectors": "16/25 selectors resolved; ABI matches outrank public selector candidates.",
+        "selectors": "0/0 selectors resolved; ABI matches outrank public selector candidates.",
         "verificationBoundary": "Verified ABI matches are strong evidence. Public selector databases can be ambiguous, and unverified bytecode does not reveal every execution condition."
       }
     },
@@ -100327,7 +100683,7 @@
         "name": "𑀭𑀭𑀭𑀭𑀭",
         "symbol": "BFF",
         "decimals": 18,
-        "totalSupply": "580189057805908522144",
+        "totalSupply": "580188786843260884227",
         "nameAnalysis": {
           "original": "𑀭𑀭𑀭𑀭𑀭",
           "normalized": "𑀭𑀭𑀭𑀭𑀭",
@@ -116533,7 +116889,7 @@
         "initialSupplySnapshot": 666
       },
       "metadata": {
-        "name": null,
+        "name": "Bob Dylan",
         "symbol": "BARD",
         "decimals": 18,
         "totalSupply": "666000000000000000000",
@@ -119113,8 +119469,8 @@
         {
           "selector": "0x06fdde03",
           "signature": "name()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "name()"
           ],
@@ -119123,14 +119479,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the contract or token name.",
             "caution": "Display metadata only; it does not prove identity or legitimacy.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x095ea7b3",
           "signature": "approve(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "approve(address,uint256)"
           ],
@@ -119139,14 +119495,14 @@
             "access": "Token holder (state-changing)",
             "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
             "caution": "Approval does not move tokens immediately, but it grants spending authority.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x18160ddd",
           "signature": "totalSupply()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "totalSupply()"
           ],
@@ -119155,14 +119511,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the current total supply recorded by the contract.",
             "caution": "This is total supply, not necessarily circulating supply.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x23b872dd",
           "signature": "transferFrom(address,address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transferFrom(address,address,uint256)"
           ],
@@ -119171,14 +119527,14 @@
             "access": "Approved spender (state-changing)",
             "effect": "Moves tokens from one address to another using an allowance or other authorization.",
             "caution": "Usually reduces allowance; custom contracts may behave differently.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x313ce567",
           "signature": "decimals()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "decimals()"
           ],
@@ -119187,14 +119543,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns how raw integer token units are displayed as decimal amounts.",
             "caution": "The on-chain value is authoritative for formatting this contract's units.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x39509351",
           "signature": "increaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "increaseAllowance(address,uint256)"
           ],
@@ -119203,14 +119559,14 @@
             "access": "Unknown until ABI mutability/source is inspected",
             "effect": "Custom contract function named increaseAllowance.",
             "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
+            "explanationConfidence": "verified name; meaning inferred"
           }
         },
         {
           "selector": "0x42966c68",
           "signature": "burn(uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "burn(uint256)"
           ],
@@ -119219,7 +119575,7 @@
             "access": "Token holder or authorized caller (state-changing)",
             "effect": "Destroys a specified amount of tokens under the contract's rules.",
             "caution": "Burning generally cannot be reversed.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -119309,8 +119665,8 @@
         {
           "selector": "0x70a08231",
           "signature": "balanceOf(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "balanceOf(address)"
           ],
@@ -119319,14 +119675,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the token balance recorded for an address.",
             "caution": "The returned value uses the token's raw units and decimals.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x715018a6",
           "signature": "renounceOwnership()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "renounceOwnership()"
           ],
@@ -119335,7 +119691,7 @@
             "access": "Usually current owner (state-changing)",
             "effect": "Sets ownership to no owner, commonly the zero address.",
             "caution": "Often irreversible; verify implementation and pending-owner patterns.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -119355,8 +119711,8 @@
         {
           "selector": "0x79cc6790",
           "signature": "burnFrom(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "burnFrom(address,uint256)"
           ],
@@ -119365,7 +119721,7 @@
             "access": "Approved or privileged caller (state-changing)",
             "effect": "Destroys tokens held by another address using allowance or authority.",
             "caution": "Check who is permitted to burn another holder's tokens.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -119385,8 +119741,8 @@
         {
           "selector": "0x8da5cb5b",
           "signature": "owner()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "owner()"
           ],
@@ -119395,14 +119751,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the address recognized as the owner or administrator.",
             "caution": "Owner powers must be determined from the actual callable functions and source.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0x95d89b41",
           "signature": "symbol()",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "symbol()"
           ],
@@ -119411,14 +119767,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns the short token symbol.",
             "caution": "Symbols can be duplicated across different contracts.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0xa457c2d7",
           "signature": "decreaseAllowance(address,uint256)",
-          "confidence": "public_database",
-          "source": "4byte.directory",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "decreaseAllowance(address,uint256)"
           ],
@@ -119427,14 +119783,14 @@
             "access": "Unknown until ABI mutability/source is inspected",
             "effect": "Custom contract function named decreaseAllowance.",
             "caution": "Its name is a clue, not proof of internal behavior.",
-            "explanationConfidence": "inferred from resolved signature"
+            "explanationConfidence": "verified name; meaning inferred"
           }
         },
         {
           "selector": "0xa9059cbb",
           "signature": "transfer(address,uint256)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transfer(address,uint256)"
           ],
@@ -119443,7 +119799,7 @@
             "access": "Token holder (state-changing)",
             "effect": "Moves tokens from the caller to another address.",
             "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
@@ -119463,8 +119819,8 @@
         {
           "selector": "0xdd62ed3e",
           "signature": "allowance(address,address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "allowance(address,address)"
           ],
@@ -119473,14 +119829,14 @@
             "access": "Anyone (read-only)",
             "effect": "Returns how many tokens an owner has authorized a spender to use.",
             "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         },
         {
           "selector": "0xf2fde38b",
           "signature": "transferOwnership(address)",
-          "confidence": "verified_dictionary",
-          "source": "local signature dictionary",
+          "confidence": "verified_abi",
+          "source": "verified explorer ABI",
           "candidates": [
             "transferOwnership(address)"
           ],
@@ -119489,12 +119845,190 @@
             "access": "Usually current owner (state-changing)",
             "effect": "Transfers administrative ownership to another address.",
             "caution": "Changes who may control owner-restricted functions.",
-            "explanationConfidence": "known signature glossary"
+            "explanationConfidence": "verified signature + glossary"
           }
         }
       ],
-      "sourceFunctionSignatures": [],
-      "sourceFunctionDetails": [],
+      "sourceFunctionSignatures": [
+        "allowance(address,address)",
+        "approve(address,uint256)",
+        "balanceOf(address)",
+        "burn(uint256)",
+        "burnFrom(address,uint256)",
+        "decimals()",
+        "decreaseAllowance(address,uint256)",
+        "increaseAllowance(address,uint256)",
+        "name()",
+        "owner()",
+        "renounceOwnership()",
+        "symbol()",
+        "totalSupply()",
+        "transfer(address,uint256)",
+        "transferFrom(address,address,uint256)",
+        "transferOwnership(address)"
+      ],
+      "sourceFunctionDetails": [
+        {
+          "signature": "allowance(address,address)",
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how many tokens an owner has authorized a spender to use.",
+            "caution": "A large allowance permits the spender to transfer up to that amount, subject to contract rules.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "approve(address,uint256)",
+          "functionInfo": {
+            "category": "Approvals",
+            "access": "Token holder (state-changing)",
+            "effect": "Sets or replaces the amount a spender is allowed to transfer from the caller.",
+            "caution": "Approval does not move tokens immediately, but it grants spending authority.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "balanceOf(address)",
+          "functionInfo": {
+            "category": "Balances",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the token balance recorded for an address.",
+            "caution": "The returned value uses the token's raw units and decimals.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "burn(uint256)",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Token holder or authorized caller (state-changing)",
+            "effect": "Destroys a specified amount of tokens under the contract's rules.",
+            "caution": "Burning generally cannot be reversed.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "burnFrom(address,uint256)",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Approved or privileged caller (state-changing)",
+            "effect": "Destroys tokens held by another address using allowance or authority.",
+            "caution": "Check who is permitted to burn another holder's tokens.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "decimals()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns how raw integer token units are displayed as decimal amounts.",
+            "caution": "The on-chain value is authoritative for formatting this contract's units.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "decreaseAllowance(address,uint256)",
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named decreaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "signature": "increaseAllowance(address,uint256)",
+          "functionInfo": {
+            "category": "Custom Function",
+            "access": "Unknown until ABI mutability/source is inspected",
+            "effect": "Custom contract function named increaseAllowance.",
+            "caution": "Its name is a clue, not proof of internal behavior.",
+            "explanationConfidence": "verified name; meaning inferred"
+          }
+        },
+        {
+          "signature": "name()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the contract or token name.",
+            "caution": "Display metadata only; it does not prove identity or legitimacy.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "owner()",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the address recognized as the owner or administrator.",
+            "caution": "Owner powers must be determined from the actual callable functions and source.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "renounceOwnership()",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Sets ownership to no owner, commonly the zero address.",
+            "caution": "Often irreversible; verify implementation and pending-owner patterns.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "symbol()",
+          "functionInfo": {
+            "category": "Metadata",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the short token symbol.",
+            "caution": "Symbols can be duplicated across different contracts.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "totalSupply()",
+          "functionInfo": {
+            "category": "Supply",
+            "access": "Anyone (read-only)",
+            "effect": "Returns the current total supply recorded by the contract.",
+            "caution": "This is total supply, not necessarily circulating supply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transfer(address,uint256)",
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Token holder (state-changing)",
+            "effect": "Moves tokens from the caller to another address.",
+            "caution": "Taxes, restrictions, pauses, or custom transfer logic may apply.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transferFrom(address,address,uint256)",
+          "functionInfo": {
+            "category": "Transfers",
+            "access": "Approved spender (state-changing)",
+            "effect": "Moves tokens from one address to another using an allowance or other authorization.",
+            "caution": "Usually reduces allowance; custom contracts may behave differently.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        },
+        {
+          "signature": "transferOwnership(address)",
+          "functionInfo": {
+            "category": "Administration",
+            "access": "Usually current owner (state-changing)",
+            "effect": "Transfers administrative ownership to another address.",
+            "caution": "Changes who may control owner-restricted functions.",
+            "explanationConfidence": "verified signature + glossary"
+          }
+        }
+      ],
       "probes": {
         "owner": "0x7a20189b297343cf26d8548764b04891f37f3414",
         "implementation": null,
@@ -119532,11 +120066,11 @@
         ]
       },
       "source": {
-        "verified": false,
-        "contractName": null,
-        "compilerVersion": null,
+        "verified": true,
+        "contractName": "EasternLightning",
+        "compilerVersion": "v0.8.21+commit.d9974bed",
         "proxy": false,
-        "abiFunctionCount": 0
+        "abiFunctionCount": 16
       },
       "discovery": [
         {
@@ -131079,7 +131613,7 @@
         "name": "HEXiKo_O",
         "symbol": "ROYALTY™",
         "decimals": 18,
-        "totalSupply": "3000012128979542582",
+        "totalSupply": "3000012130697222329",
         "nameAnalysis": {
           "original": "HEXiKo_O",
           "normalized": "HEXiKo_O",
@@ -132649,7 +133183,7 @@
         "name": "Ditto",
         "symbol": "DIBS™",
         "decimals": 18,
-        "totalSupply": "3000349771967591060",
+        "totalSupply": "3000349807766614441",
         "nameAnalysis": {
           "original": "Ditto",
           "normalized": "Ditto",
@@ -134256,7 +134790,7 @@
         "name": "Warning",
         "symbol": "MUNITION™",
         "decimals": 18,
-        "totalSupply": "3030970996866127576",
+        "totalSupply": "3030980972317147996",
         "nameAnalysis": {
           "original": "Warning",
           "normalized": "Warning",
@@ -136863,7 +137397,7 @@
         "name": "Derivative Subsidy",
         "symbol": "SUBSIDY™",
         "decimals": 18,
-        "totalSupply": "1000000046597825053",
+        "totalSupply": "1000000046637716951",
         "nameAnalysis": {
           "original": "Derivative Subsidy",
           "normalized": "Derivative Subsidy",
@@ -139603,7 +140137,7 @@
         "name": "Integrative Hedge",
         "symbol": "HEDGE™",
         "decimals": 18,
-        "totalSupply": "1000000875548102763",
+        "totalSupply": "1000000876293719988",
         "nameAnalysis": {
           "original": "Integrative Hedge",
           "normalized": "Integrative Hedge",
@@ -147508,7 +148042,7 @@
         "name": "Random Number Generator",
         "symbol": "RNG",
         "decimals": 18,
-        "totalSupply": "477692064000000000000000000",
+        "totalSupply": "479630558000000000000000000",
         "nameAnalysis": {
           "original": "Random Number Generator",
           "normalized": "Random Number Generator",
@@ -150723,7 +151257,7 @@
         "name": "libAtropaMath v1.1",
         "symbol": "MATH",
         "decimals": 18,
-        "totalSupply": "477664567999999999999999999",
+        "totalSupply": "479603061999999999999999999",
         "nameAnalysis": {
           "original": "libAtropaMath v1.1",
           "normalized": "libAtropaMath v1.1",
@@ -162135,7 +162669,7 @@
         "name": "AFFECTION™",
         "symbol": "Ⓐ",
         "decimals": 18,
-        "totalSupply": "503514866400000000001572863",
+        "totalSupply": "505475034400000000001572863",
         "nameAnalysis": {
           "original": "AFFECTION™",
           "normalized": "AFFECTIONTM",
@@ -168546,7 +169080,7 @@
         "initialSupplySnapshot": 0
       },
       "metadata": {
-        "name": null,
+        "name": "Not Exist",
         "symbol": "TOD",
         "decimals": 18,
         "totalSupply": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
@@ -169832,7 +170366,7 @@
         "name": "Tetratricopeptides",
         "symbol": "正",
         "decimals": 18,
-        "totalSupply": "85217396985408283305229866",
+        "totalSupply": "86185295190408283305229866",
         "nameAnalysis": {
           "original": "Tetratricopeptides",
           "normalized": "Tetratricopeptides",
@@ -177373,7 +177907,7 @@
         "name": "Ordo Templi Orientis",
         "symbol": "O.T.O.",
         "decimals": 18,
-        "totalSupply": "3115051008407608291120470373",
+        "totalSupply": "3115319923407608291120470373",
         "nameAnalysis": {
           "original": "Ordo Templi Orientis",
           "normalized": "Ordo Templi Orientis",
@@ -177909,7 +178443,7 @@
         "name": "Order of the Temple of the East",
         "symbol": "O.T.O.",
         "decimals": 18,
-        "totalSupply": "1941151418174997747434241705",
+        "totalSupply": "1955800241174997747434241738",
         "nameAnalysis": {
           "original": "Order of the Temple of the East",
           "normalized": "Order of the Temple of the East",
@@ -178458,7 +178992,7 @@
         "name": "Kate Blockbuster Middleton",
         "symbol": "MISUNDERSTAND®",
         "decimals": 18,
-        "totalSupply": "17862728791872475778567925",
+        "totalSupply": "17862728793043727398614793",
         "nameAnalysis": {
           "original": "Kate Blockbuster Middleton",
           "normalized": "Kate Blockbuster Middleton",
@@ -179971,7 +180505,7 @@
         "name": "サイドティック",
         "symbol": "クッィテドイサ",
         "decimals": 18,
-        "totalSupply": "3568949800682355064076",
+        "totalSupply": "3568950675455009240411",
         "nameAnalysis": {
           "original": "サイドティック",
           "normalized": "サイドティック",
@@ -184550,7 +185084,7 @@
       },
       "metadata": {
         "name": "Dissertation",
-        "symbol": "CU㉾NY㉾",
+        "symbol": null,
         "decimals": 18,
         "totalSupply": "985930415000000000000000000",
         "nameAnalysis": {
@@ -190659,7 +191193,7 @@
         "name": "㉾ Ֆէտէրալ Ւիսա Բրոկրամ ㉾",
         "symbol": "V㉾SA",
         "decimals": 18,
-        "totalSupply": "480314689999999999997976",
+        "totalSupply": "480712689999999999997976",
         "nameAnalysis": {
           "original": "㉾ Ֆէտէրալ Ւիսա Բրոկրամ ㉾",
           "normalized": "우 Ֆէտէրալ Ւիսա Բրոկրամ 우",
@@ -195350,6 +195884,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -195781,11 +196320,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -196499,6 +197033,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -196930,11 +197469,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -197648,6 +198182,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -198079,11 +198618,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -198797,6 +199331,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -199228,11 +199767,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -200075,6 +200609,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -200506,11 +201045,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -201353,6 +201887,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -201784,11 +202323,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -204377,6 +204911,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -204808,11 +205347,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -205436,6 +205970,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -205867,11 +206406,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -206495,6 +207029,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -206926,11 +207465,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -207554,6 +208088,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -207985,11 +208524,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -208949,6 +209483,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -209380,11 +209919,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -210008,6 +210542,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -210439,11 +210978,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -212703,7 +213237,7 @@
         "token0": null,
         "token1": null,
         "parent": null,
-        "registryCount": null
+        "registryCount": 0
       },
       "risks": [],
       "bytecode": {
@@ -215717,6 +216251,11 @@
         },
         {
           "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+          "depth": 1
+        },
+        {
+          "type": "contract_reference",
           "from": "0xb4c1248812dabf72cb2e82175b4c0acffe4d2b10",
           "depth": 1
         },
@@ -216013,11 +216552,6 @@
         {
           "type": "contract_reference",
           "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-          "depth": 1
-        },
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
           "depth": 1
         },
         {
@@ -219640,7 +220174,7 @@
         "name": "vePickle",
         "symbol": "DILL",
         "decimals": 18,
-        "totalSupply": "73164871043601085491360",
+        "totalSupply": "67306549919441550944850",
         "nameAnalysis": {
           "original": "vePickle",
           "normalized": "vePickle",
@@ -226822,6 +227356,90 @@
         {
           "type": "contract_reference",
           "from": "0xe5d3a6e88590fc2a8037d9ccbd816c05b1ff5f11",
+          "depth": 1
+        }
+      ],
+      "errors": [],
+      "conclusions": {
+        "technical": "unknown_contract (low confidence)",
+        "metadata": "No readable token metadata returned.",
+        "selectors": "0/0 selectors resolved; ABI matches outrank public selector candidates.",
+        "verificationBoundary": "Verified ABI matches are strong evidence. Public selector databases can be ambiguous, and unverified bytecode does not reveal every execution condition."
+      }
+    },
+    {
+      "address": "0x58221220d69ddad760b1418aaab7a560e33df0ab",
+      "seed": {
+        "name": null,
+        "symbol": null,
+        "initialSupplySnapshot": null
+      },
+      "metadata": {
+        "name": null,
+        "symbol": null,
+        "decimals": 0,
+        "nameAnalysis": {
+          "original": "",
+          "normalized": "",
+          "normalizationChanged": false,
+          "scripts": [],
+          "characters": [],
+          "codePoints": [],
+          "privateUse": false,
+          "controls": [],
+          "mixedScript": false,
+          "transliteration": null,
+          "meaningHint": null,
+          "safeFallback": "(empty)"
+        },
+        "symbolAnalysis": {
+          "original": "",
+          "normalized": "",
+          "normalizationChanged": false,
+          "scripts": [],
+          "characters": [],
+          "codePoints": [],
+          "privateUse": false,
+          "controls": [],
+          "mixedScript": false,
+          "transliteration": null,
+          "meaningHint": null,
+          "safeFallback": "(empty)"
+        }
+      },
+      "classification": {
+        "family": "unknown_contract",
+        "confidence": "low",
+        "evidence": []
+      },
+      "selectorDetails": [],
+      "sourceFunctionSignatures": [],
+      "sourceFunctionDetails": [],
+      "probes": {
+        "owner": null,
+        "implementation": null,
+        "token0": null,
+        "token1": null,
+        "parent": null,
+        "registryCount": 0
+      },
+      "risks": [],
+      "bytecode": {
+        "size": 0,
+        "fingerprint": null,
+        "embeddedAddresses": []
+      },
+      "source": {
+        "verified": false,
+        "contractName": null,
+        "compilerVersion": null,
+        "proxy": false,
+        "abiFunctionCount": 0
+      },
+      "discovery": [
+        {
+          "type": "contract_reference",
+          "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
           "depth": 1
         }
       ],
@@ -240844,90 +241462,6 @@
       }
     },
     {
-      "address": "0x58221220f65c4e6056cd09feedfdd29be016f1e5",
-      "seed": {
-        "name": null,
-        "symbol": null,
-        "initialSupplySnapshot": null
-      },
-      "metadata": {
-        "name": null,
-        "symbol": null,
-        "decimals": 0,
-        "nameAnalysis": {
-          "original": "",
-          "normalized": "",
-          "normalizationChanged": false,
-          "scripts": [],
-          "characters": [],
-          "codePoints": [],
-          "privateUse": false,
-          "controls": [],
-          "mixedScript": false,
-          "transliteration": null,
-          "meaningHint": null,
-          "safeFallback": "(empty)"
-        },
-        "symbolAnalysis": {
-          "original": "",
-          "normalized": "",
-          "normalizationChanged": false,
-          "scripts": [],
-          "characters": [],
-          "codePoints": [],
-          "privateUse": false,
-          "controls": [],
-          "mixedScript": false,
-          "transliteration": null,
-          "meaningHint": null,
-          "safeFallback": "(empty)"
-        }
-      },
-      "classification": {
-        "family": "unknown_contract",
-        "confidence": "low",
-        "evidence": []
-      },
-      "selectorDetails": [],
-      "sourceFunctionSignatures": [],
-      "sourceFunctionDetails": [],
-      "probes": {
-        "owner": null,
-        "implementation": null,
-        "token0": null,
-        "token1": null,
-        "parent": null,
-        "registryCount": 0
-      },
-      "risks": [],
-      "bytecode": {
-        "size": 0,
-        "fingerprint": null,
-        "embeddedAddresses": []
-      },
-      "source": {
-        "verified": false,
-        "contractName": null,
-        "compilerVersion": null,
-        "proxy": false,
-        "abiFunctionCount": 0
-      },
-      "discovery": [
-        {
-          "type": "contract_reference",
-          "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-          "depth": 1
-        }
-      ],
-      "errors": [],
-      "conclusions": {
-        "technical": "unknown_contract (low confidence)",
-        "metadata": "No readable token metadata returned.",
-        "selectors": "0/0 selectors resolved; ABI matches outrank public selector candidates.",
-        "verificationBoundary": "Verified ABI matches are strong evidence. Public selector databases can be ambiguous, and unverified bytecode does not reveal every execution condition."
-      }
-    },
-    {
       "address": "0x58221220ce3bb05c2564ec558de88ea9af1f7194",
       "seed": {
         "name": null,
@@ -250487,7 +251021,6 @@
         "name": null,
         "symbol": null,
         "decimals": 0,
-        "totalSupply": null,
         "nameAnalysis": {
           "original": "",
           "normalized": "",
@@ -261207,7 +261740,7 @@
         "name": "Dai Stablecoin",
         "symbol": "DAI",
         "decimals": 18,
-        "totalSupply": "44363049883814298440329842820",
+        "totalSupply": "44362652747600623399151884938",
         "nameAnalysis": {
           "original": "Dai Stablecoin",
           "normalized": "Dai Stablecoin",
@@ -269387,7 +269920,6 @@
         "token0": null,
         "token1": null,
         "parent": null,
-        "multiplier": null,
         "registryCount": 0
       },
       "risks": [],
@@ -278396,6 +278928,104 @@
     },
     {
       "from": "0xe5d3a6e88590fc2a8037d9ccbd816c05b1ff5f11",
+      "to": "0xffffffffffffffffffffffffffffffffffffffff",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x20625f8201527f616c616e636500000000000000",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x2062616c616e5f8201527f636500000000000000",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x206e6f7420746865206f776e65725f8201525056",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x20746865207a65726f20615f8201527f64647265",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x58221220d69ddad760b1418aaab7a560e33df0ab",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x5f8201527f730000000000000000000000000000",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x656420616c6c6f77616e63652062656c6f775f82",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x66657220616d6f756e7420657863656564732062",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x6665722066726f6d20746865207a65726f206164",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x66657220746f20746865207a65726f2061646472",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x7300000000000000000000000000000000000000",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x756666696369656e7420616c6c6f77616e636500",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
+      "to": "0x9190611332565b60405180910390f35b61028461",
+      "type": "bytecode_reference",
+      "evidence": "PUSH20 constant",
+      "confidence": "low"
+    },
+    {
+      "from": "0x7fb09ee1a2c0e8b6d1c4e19c0248b3cbc0113af6",
       "to": "0xffffffffffffffffffffffffffffffffffffffff",
       "type": "bytecode_reference",
       "evidence": "PUSH20 constant",
@@ -287503,104 +288133,6 @@
     },
     {
       "from": "0x54d88f0c4a738247dadf160923e1b1c5dc4f510f",
-      "to": "0xffffffffffffffffffffffffffffffffffffffff",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x20625f8201527f616c616e636500000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x2062616c616e5f8201527f636500000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x206e6f7420746865206f776e65725f8201525056",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x20746865207a65726f20615f8201527f64647265",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x58221220f65c4e6056cd09feedfdd29be016f1e5",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x5f8201527f730000000000000000000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x656420616c6c6f77616e63652062656c6f775f82",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x66657220616d6f756e7420657863656564732062",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x6665722066726f6d20746865207a65726f206164",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x66657220746f20746865207a65726f2061646472",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x7300000000000000000000000000000000000000",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x756666696369656e7420616c6c6f77616e636500",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
-      "to": "0x9190611332565b60405180910390f35b61028461",
-      "type": "bytecode_reference",
-      "evidence": "PUSH20 constant",
-      "confidence": "low"
-    },
-    {
-      "from": "0x7e80579ef57a2b80e1e7bc181a5cac98767d24ab",
       "to": "0xffffffffffffffffffffffffffffffffffffffff",
       "type": "bytecode_reference",
       "evidence": "PUSH20 constant",
